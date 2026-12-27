@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi there 👋 I'm Swathy!
 
-<!--
-**Swathy-S-08/Swathy-S-08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Engineering student exploring the intersection of Data Science, Machine Learning, and research.
 
-Here are some ideas to get you started:
+🔭 Currently working on: Building practical software applications and exploring projects involving machine learning and backend development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning: Data Structures & Algorithms, Data Science, Machine Learning, and statistical concepts.
+
+👯 Looking to collaborate on: Research-oriented projects, ML experiments, and open-source initiatives.
+
+🤔 Looking for help with: Exploring research domains, understanding ML concepts in depth, and discovering new areas to investigate.
+
+💬 Ask me about: Python, NumPy, Machine Learning fundamentals, and my experiments with neural networks.
+
+📫 Reach me at: LinkedIn
+
+⚡ Fun fact: I built a neural network from scratch using NumPy to understand how things work beyond using pre-built frameworks!
+
