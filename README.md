@@ -14,5 +14,5 @@
 
 📫 Reach me at: LinkedIn
 
-⚡ Fun fact: I built a neural network from scratch using NumPy to understand how things work beyond using pre-built frameworks!
+
 
