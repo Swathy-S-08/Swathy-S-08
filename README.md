@@ -12,7 +12,7 @@
 
 💬 Ask me about: Python, NumPy, Machine Learning fundamentals, and my experiments with neural networks.
 
-📫 Reach me at: LinkedIn
+📫 Reach me at: [LinkedIn](https://www.linkedin.com/in/swathy-suresh-961453380/)
 
 
 
